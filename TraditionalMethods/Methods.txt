@@ -1,0 +1,4 @@
+Before the era of Deep Learning, 3 traditional methods were in use for similarity search:
+#Jaccard
+#W-Shingling
+#Levenshtein
