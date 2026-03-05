@@ -1,5 +1,9 @@
 # Vector Similarity Search & FAISS
 
+<p align="center">
+  <img src="faiss_logo.webp" alt="FAISS Logo" width="600"/>
+</p>
+
 A personal learning repository documenting my journey into vector similarity search and FAISS (Facebook AI Similarity Search). This repo serves as my knowledge base, containing notes, experiments, and implementations as I explore these fundamental concepts in modern AI and information retrieval.
 
 ## What This Repo Is About
