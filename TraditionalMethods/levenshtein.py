@@ -1,3 +1,5 @@
+'''Calculating Levenshtein distance'''
+
 def levenshtein_distance(a, b):
     n = len(a)
     m = len(b)
